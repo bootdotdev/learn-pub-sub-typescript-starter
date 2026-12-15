@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "target": "es2022",
+    "types": ["node"],
     "lib": ["es2022", "dom", "dom.Iterable"],
     "module": "nodenext",
     "moduleResolution": "nodenext",
